@@ -2,7 +2,7 @@
 
 A small, framework-free TypeScript engine for number Bingo, the turn-based game where each player fills a grid with the numbers 1 to N, players take turns calling numbers, and the first to complete enough rows, columns or diagonals (five lines spell B-I-N-G-O on a 5x5 board) wins.
 
-It is the game logic behind [Bingo Multiplayer](https://play.google.com/store/apps/details?id=ae.aju.bingo), rewritten as a standalone, tested library so anyone can build their own version for the web, React Native, Capacitor or a server.
+It is the game logic behind Bingo Multiplayer ([App Store](https://apps.apple.com/ae/app/bingo-multiplayer/id6838687348), [Google Play](https://play.google.com/store/apps/details?id=ae.aju.bingo), [web](https://bingo.aju.ae)), rewritten as a standalone, tested library so anyone can build their own version for the web, React Native, Capacitor or a server.
 
 - No dependencies, no UI, no network code: plug in React, Vue, PeerJS, Firebase or WebSockets yourself
 - Seeded boards: send a seed instead of a whole board, and every client rebuilds the same boards
