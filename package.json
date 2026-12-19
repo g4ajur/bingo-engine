@@ -1,0 +1,30 @@
+{
+  "name": "bingo-engine",
+  "version": "0.1.0",
+  "description": "Framework-free TypeScript engine for number Bingo games: seeded boards, free cells, line detection, turn-based multiplayer state and a simple bot.",
+  "keywords": ["bingo", "game", "multiplayer", "board-game", "seeded-random", "typescript"],
+  "license": "MIT",
+  "author": "Ajur (aju.ae)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "tsc -p tsconfig.json && node --test \".test-build/test/*.test.js\"",
+    "example": "tsc -p tsconfig.json && node .test-build/examples/terminal-game.js",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
